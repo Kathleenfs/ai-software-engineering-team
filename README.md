@@ -75,7 +75,17 @@ A arquitetura será refinada ao longo do desenvolvimento, considerando os requis
 ```text
 ai-software-engineering-team/
 ├── agents/
+│   ├── agent-core/
+│   ├── security-agent/
+│   ├── bug-hunter-agent/
+│   ├── qa-agent/
+│   ├── developer-agent/
+│   ├── test-engineer-agent/
+│   ├── code-reviewer-agent/
+│   └── orchestrator-agent/
 ├── docs/
+│   └── agents/
+├── backend/
 ├── frontend/
 ├── sandbox/
 ├── .gitignore
@@ -84,7 +94,10 @@ ai-software-engineering-team/
 ```
 
 - `agents/`: implementação e recursos dos agentes especializados.
+- `agents/agent-core/`: componentes compartilhados entre os agentes.
 - `docs/`: documentação técnica, arquitetura e decisões do projeto.
+- `docs/agents/`: documentação individual dos agentes.
+- `backend/`: APIs, serviços e integração com os agentes.
 - `frontend/`: interface de interação com os agentes.
 - `sandbox/`: ambiente de experimentação, testes e validação.
 
